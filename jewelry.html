@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fine Jewelry | LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><h1>LUXE</h1></a>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="women.html" class="nav-link">Women</a></li>
+                        <li><a href="men.html" class="nav-link">Men</a></li>
+                        <li><a href="jewelry.html" class="nav-link active">Jewelry</a></li>
+                        <li><a href="#" class="nav-link">Accessories</a></li>
+                        <li><a href="#" class="nav-link">Sale</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <button class="account-btn"><i class="fas fa-user"></i></button>
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Jewelry</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="page-header jewelry-header">
+        <div class="container">
+            <h1>Fine Jewelry Collection</h1>
+            <p>Exquisite pieces crafted with precision and elegance</p>
+        </div>
+    </section>
+
+    <!-- Filters and Sort -->
+    <section class="catalog-controls">
+        <div class="container">
+            <div class="controls-row">
+                <div class="filters">
+                    <button class="filter-toggle"><i class="fas fa-filter"></i> Filters</button>
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <h4>Category</h4>
+                            <label><input type="checkbox" value="necklaces"> Necklaces</label>
+                            <label><input type="checkbox" value="earrings"> Earrings</label>
+                            <label><input type="checkbox" value="rings"> Rings</label>
+                            <label><input type="checkbox" value="bracelets"> Bracelets</label>
+                        </div>
+                        <div class="filter-group">
+                            <h4>Material</h4>
+                            <label><input type="checkbox" value="gold"> Gold</label>
+                            <label><input type="checkbox" value="silver"> Silver</label>
+                            <label><input type="checkbox" value="platinum"> Platinum</label>
+                            <label><input type="checkbox" value="diamond"> Diamond</label>
+                        </div>
+                        <div class="filter-group">
+                            <h4>Price Range</h4>
+                            <label><input type="checkbox" value="0-100"> Under $100</label>
+                            <label><input type="checkbox" value="100-300"> $100 - $300</label>
+                            <label><input type="checkbox" value="300-500"> $300 - $500</label>
+                            <label><input type="checkbox" value="500+"> $500+</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sort-options">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+                
+                <div class="results-count">
+                    <span id="product-count">18</span> Products
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="product-catalog">
+        <div class="container">
+            <div class="products-grid catalog-grid">
+                <div class="product-card jewelry-card" data-category="necklaces" data-price="299.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&h=400&fit=crop" alt="Gold Statement Necklace">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="gold-necklace" data-price="299.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge premium">Premium</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Statement Necklace</h3>
+                        <p class="product-price">$299.99</p>
+                        <p class="product-material">18K Gold Plated</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="earrings" data-price="199.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&h=400&fit=crop" alt="Diamond Earrings">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="diamond-earrings" data-price="199.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Diamond Stud Earrings</h3>
+                        <p class="product-price">$199.99</p>
+                        <p class="product-material">Sterling Silver with CZ</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="bracelets" data-price="149.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1506629905607-67d2c589e73c?w=300&h=400&fit=crop" alt="Silver Bracelet">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="silver-bracelet" data-price="149.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silver Chain Bracelet</h3>
+                        <p class="product-price">$149.99</p>
+                        <p class="product-material">925 Sterling Silver</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="rings" data-price="349.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&h=400&fit=crop&auto=format&crop=center" alt="Engagement Ring">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="engagement-ring" data-price="349.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Solitaire Ring</h3>
+                        <p class="product-price">$349.99</p>
+                        <p class="product-material">14K White Gold</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="necklaces" data-price="179.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&h=400&fit=crop" alt="Pearl Necklace">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="pearl-necklace" data-price="179.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cultured Pearl Necklace</h3>
+                        <p class="product-price">$179.99</p>
+                        <p class="product-material">Freshwater Pearls</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="earrings" data-price="89.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=300&h=400&fit=crop" alt="Hoop Earrings">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="hoop-earrings" data-price="89.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Hoop Earrings</h3>
+                        <p class="product-price">$89.99</p>
+                        <p class="product-material">Gold Filled</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="bracelets" data-price="229.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&h=400&fit=crop" alt="Tennis Bracelet">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="tennis-bracelet" data-price="229.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tennis Bracelet</h3>
+                        <p class="product-price">$229.99 <span class="original-price">$299.99</span></p>
+                        <p class="product-material">Sterling Silver with CZ</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="rings" data-price="125.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603561596112-db2eca6a46d1?w=300&h=400&fit=crop" alt="Band Ring">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="band-ring" data-price="125.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Eternity Band Ring</h3>
+                        <p class="product-price">$125.99</p>
+                        <p class="product-material">14K Rose Gold</p>
+                    </div>
+                </div>
+
+                <div class="product-card jewelry-card" data-category="necklaces" data-price="399.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=300&h=400&fit=crop" alt="Diamond Necklace">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="diamond-necklace" data-price="399.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge premium">Premium</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Diamond Pendant Necklace</h3>
+                        <p class="product-price">$399.99</p>
+                        <p class="product-material">14K White Gold with Diamond</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay in Style</h2>
+                <p>Subscribe to get exclusive offers and latest fashion updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LUXE</h3>
+                    <p>Your destination for luxury fashion and fine jewelry</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="women.html">Women's Fashion</a></li>
+                        <li><a href="men.html">Men's Fashion</a></li>
+                        <li><a href="jewelry.html">Jewelry</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

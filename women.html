@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Collection | LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><h1>LUXE</h1></a>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="women.html" class="nav-link active">Women</a></li>
+                        <li><a href="men.html" class="nav-link">Men</a></li>
+                        <li><a href="jewelry.html" class="nav-link">Jewelry</a></li>
+                        <li><a href="#" class="nav-link">Accessories</a></li>
+                        <li><a href="#" class="nav-link">Sale</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <button class="account-btn"><i class="fas fa-user"></i></button>
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Women</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Women's Collection</h1>
+            <p>Discover our curated selection of elegant and contemporary pieces</p>
+        </div>
+    </section>
+
+    <!-- Filters and Sort -->
+    <section class="catalog-controls">
+        <div class="container">
+            <div class="controls-row">
+                <div class="filters">
+                    <button class="filter-toggle"><i class="fas fa-filter"></i> Filters</button>
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <h4>Category</h4>
+                            <label><input type="checkbox" value="dresses"> Dresses</label>
+                            <label><input type="checkbox" value="tops"> Tops & Blouses</label>
+                            <label><input type="checkbox" value="pants"> Pants & Skirts</label>
+                            <label><input type="checkbox" value="outerwear"> Outerwear</label>
+                        </div>
+                        <div class="filter-group">
+                            <h4>Size</h4>
+                            <label><input type="checkbox" value="xs"> XS</label>
+                            <label><input type="checkbox" value="s"> S</label>
+                            <label><input type="checkbox" value="m"> M</label>
+                            <label><input type="checkbox" value="l"> L</label>
+                            <label><input type="checkbox" value="xl"> XL</label>
+                        </div>
+                        <div class="filter-group">
+                            <h4>Price Range</h4>
+                            <label><input type="checkbox" value="0-50"> Under $50</label>
+                            <label><input type="checkbox" value="50-100"> $50 - $100</label>
+                            <label><input type="checkbox" value="100-200"> $100 - $200</label>
+                            <label><input type="checkbox" value="200+"> $200+</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sort-options">
+                    <label for="sort">Sort by:</label>
+                    <select id="sort">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+                
+                <div class="results-count">
+                    <span id="product-count">24</span> Products
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="product-catalog">
+        <div class="container">
+            <div class="products-grid catalog-grid">
+                <div class="product-card" data-category="dresses" data-price="129.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=300&h=400&fit=crop" alt="Elegant Evening Dress">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="elegant-dress" data-price="129.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Elegant Evening Dress</h3>
+                        <p class="product-price">$129.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #000"></span>
+                            <span class="color-option" style="background: #8B4513"></span>
+                            <span class="color-option" style="background: #191970"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops" data-price="79.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=300&h=400&fit=crop" alt="Silk Blouse">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="silk-blouse" data-price="79.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silk Blouse</h3>
+                        <p class="product-price">$79.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #FFF8DC"></span>
+                            <span class="color-option" style="background: #F0F8FF"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="outerwear" data-price="189.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300&h=400&fit=crop" alt="Classic Blazer">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="classic-blazer" data-price="189.99">Add to Cart</button>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Blazer</h3>
+                        <p class="product-price">$189.99 <span class="original-price">$249.99</span></p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #000"></span>
+                            <span class="color-option" style="background: #8B4513"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dresses" data-price="95.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=300&h=400&fit=crop" alt="Summer Dress">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="summer-dress" data-price="95.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Summer Midi Dress</h3>
+                        <p class="product-price">$95.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #FFB6C1"></span>
+                            <span class="color-option" style="background: #98FB98"></span>
+                            <span class="color-option" style="background: #87CEEB"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops" data-price="65.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=400&fit=crop" alt="Casual Sweater">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="casual-sweater" data-price="65.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Casual Knit Sweater</h3>
+                        <p class="product-price">$65.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #F5DEB3"></span>
+                            <span class="color-option" style="background: #D3D3D3"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pants" data-price="89.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=300&h=400&fit=crop" alt="High Waist Pants">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="high-waist-pants" data-price="89.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>High Waist Trousers</h3>
+                        <p class="product-price">$89.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #000"></span>
+                            <span class="color-option" style="background: #556B2F"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dresses" data-price="145.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1566479179817-0b8ebd906bb3?w=300&h=400&fit=crop" alt="Cocktail Dress">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="cocktail-dress" data-price="145.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cocktail Dress</h3>
+                        <p class="product-price">$145.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #8B0000"></span>
+                            <span class="color-option" style="background: #000"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops" data-price="55.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=300&h=400&fit=crop" alt="Cotton T-Shirt">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="cotton-tshirt" data-price="55.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Cotton Tee</h3>
+                        <p class="product-price">$55.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #FFF"></span>
+                            <span class="color-option" style="background: #000"></span>
+                            <span class="color-option" style="background: #FFB6C1"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pants" data-price="75.99">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=300&h=400&fit=crop" alt="Denim Skirt">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                            <button class="add-to-cart" data-product="denim-skirt" data-price="75.99">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Denim A-Line Skirt</h3>
+                        <p class="product-price">$75.99</p>
+                        <div class="product-colors">
+                            <span class="color-option" style="background: #4682B4"></span>
+                            <span class="color-option" style="background: #000080"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay in Style</h2>
+                <p>Subscribe to get exclusive offers and latest fashion updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LUXE</h3>
+                    <p>Your destination for luxury fashion and fine jewelry</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="women.html">Women's Fashion</a></li>
+                        <li><a href="men.html">Men's Fashion</a></li>
+                        <li><a href="jewelry.html">Jewelry</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>
