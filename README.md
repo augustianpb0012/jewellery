@@ -30,6 +30,7 @@ A modern, responsive e-commerce website for luxury fashion and jewelry, inspired
 - **Mobile Menu**: Hamburger menu for mobile devices
 - **Header Effects**: Auto-hide/show on scroll with blur effect
 - **Visual Feedback**: Button states and loading indicators
+- **AI Chatbot**: Intelligent customer service assistant for inquiries
 
 ## 🚀 Technologies Used
 
@@ -75,6 +76,8 @@ The website is fully responsive and optimized for:
 ├── styles.css          # Main stylesheet
 ├── script.js           # Main JavaScript functionality
 ├── catalog.js          # Catalog-specific features
+├── chatbot.css         # Chatbot styling
+├── chatbot.js          # AI chatbot functionality
 ├── README.md           # Project documentation
 └── LICENSE             # MIT License
 ```
@@ -123,6 +126,12 @@ Then visit `http://localhost:8000` in your browser.
 - Select different color options where available
 - Use the search icon to find specific products
 
+### Customer Support
+- Click the floating chat button (bottom-right) to open the chatbot
+- Ask questions about products, shipping, returns, or sizing
+- Use quick reply buttons for common inquiries
+- Get instant responses to customer service questions
+
 ## 🎯 Key JavaScript Features
 
 ### Shopping Cart (`script.js`)
@@ -136,6 +145,13 @@ Then visit `http://localhost:8000` in your browser.
 - Sorting algorithms
 - Pagination with "Load More"
 - Search functionality
+
+### AI Chatbot (`chatbot.js`)
+- Natural language processing
+- FAQ and customer service responses
+- Product recommendations
+- Multi-topic conversation handling
+- Typing indicators and smooth animations
 
 ### UI Interactions
 - Smooth scrolling
